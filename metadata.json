@@ -1,0 +1,6 @@
+{
+  "name": "TASKFLOW",
+  "description": "Premium task management, scheduling, calendar, and productivity analytics workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
